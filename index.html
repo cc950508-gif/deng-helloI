@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pen</title>
+  </head>
+  <body>
+    
+<div class="stage">
+  <div class="card" id="card" role="button" tabindex="0"
+       aria-label="點擊翻轉個人名片">
+
+    <!-- 正面 FRONT -->
+    <section class="card-face front">
+      <div class="front-paper">
+
+        <!-- 右上角播放按鈕 -->
+        <div class="play-area">
+          <div class="play-circle">
+            <span class="play-triangle"></span>
+          </div>
+          <span class="play-caption">（點一下）</span>
+        </div>
+
+        <div class="front-content">
+          <!-- 將網址換成自己的去背照片 -->
+          <img
+  class="profile-photo"
+  id="jumpPhoto"
+  src="https://i.ibb.co/fV96vHWW/p2zplsut1pw.jpg"
+  alt="鄧詩樺個人照片"
+  title="點我跳一下！"
+/>
+
+          <h1 class="chinese-name">鄧詩樺</h1>
+
+          <p class="school">
+            高雄科技大學｜財務管理系
+          </p>
+
+          <div class="traits">
+            <div class="trait">開朗愛笑</div>
+            <div class="trait">勇於挑戰</div>
+            <div class="trait">持續成長</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 反面 BACK -->
+    <section class="card-face back">
+
+      <!-- 左側深灰色 -->
+      <div class="back-left">
+
+        <div class="qr-frame">
+          <img
+            class="qr-image"
+            src="https://api.qrserver.com/v1/create-qr-code/?size=250x250&amp;data=https%3A%2F%2Fwww.instagram.com%2Fh.h.carol_58%2F&amp;color=ffffff&amp;bgcolor=4e505e"
+            alt="Instagram QR Code">
+        </div>
+
+        <a class="ig-search"
+           href="https://www.instagram.com/h.h.carol_58/"
+           target="_blank"
+           rel="noopener noreferrer">
+          <span class="magnifier"></span>
+          <span class="ig-name">h.h.carol_58</span>
+          <span class="click-hand">☝</span>
+        </a>
+
+      </div>
+
+      <!-- 右側個人資料 -->
+      <div class="back-right">
+
+        <div class="back-white-top"></div>
+
+        <div class="info-title">
+          <span class="info-symbol">✦</span>
+          <span>MY INFORMATION</span>
+        </div>
+
+        <div class="information">
+
+          <div class="info-row">
+            <div class="info-icon">☎</div>
+            <div class="info-text">
+              <div class="info-label">Phone Number :</div>
+              <div class="info-value">0970-996-601</div>
+            </div>
+          </div>
+
+          <div class="info-row">
+            <div class="info-icon">✉</div>
+            <div class="info-text">
+              <div class="info-label">Email Address :</div>
+              <div class="info-value">
+                cc950508@gmail.com
+              </div>
+            </div>
+          </div>
+
+          <div class="info-row">
+            
+<div class="info-icon">
+  <svg class="location-icon"
+       viewBox="0 0 24 24"
+       fill="currentColor"
+       xmlns="http://www.w3.org/2000/svg">
+    <path d="M12 2C7.58 2 4 5.58 4 10c0 5.25 8 12 8 12s8-6.75 8-12c0-4.42-3.58-8-8-8zm0 11.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z"/>
+  </svg>
+</div>
+
+            <div class="info-text">
+              <div class="info-label">Address :</div>
+              <div class="info-value">
+                高雄市楠梓區東寧里清豐二路
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p class="motto">
+          Think Beyond. Create Value.
+        </p>
+
+      </div>
+    </section>
+  </div>
+
+  <p class="hint">CLICK TO FLIP · 點擊名片翻面</p>
+</div>
+
+
+    <script src="./script.js"></script>
+  </body>
+</html>
